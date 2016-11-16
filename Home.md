@@ -18,6 +18,10 @@ Simplified-Chinese Only...
 * minSize表示将要保存的内存元素的最小值的阈值，小于minSize的内存元素将不会被保存。
 
 打开百度脑图，即可将.txt文件导入到脑图
+
 [http://naotu.baidu.com ](http://naotu.baidu.com )
+
+同样地，你也可以将两个.txt文件用比对软件进行比对，比如BeyondCompare
+
 
 注意：导出到百度脑图的txt文件最好不要勾选saveDetails，因为没有意义。同样地也可以限制minSize的大小，来达到忽略冗杂的低容量内存的目的，让脑图看起来更轻便。
