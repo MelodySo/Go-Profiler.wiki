@@ -3,7 +3,8 @@ Simplified-Chinese Only...
 目前只支持中文说明。。。
 [http://gad.qq.com/article/detail/7173953](http://gad.qq.com/article/detail/7173953)
 
-本工具目前只支持是用来**内存分布整理**，并不能用来内存详细分析，如果有内存分析需求，必须使用自带的Unity Profiler的Memory部分，或移步**MemoryProfiler**:
+本工具目前只是用来**内存分布整理**，并**不能**用来**内存分析**，如果有内存分析需求，必须使用自带的Unity Profiler的Memory部分，或移步**MemoryProfiler**:
+
 [https://bitbucket.org/Unity-Technologies/memoryprofiler](https://bitbucket.org/Unity-Technologies/memoryprofiler)
 
 
