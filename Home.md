@@ -1,9 +1,10 @@
-Welcome to the Go-Profiler wiki!
-
 # How to use:
 Simplified-Chinese Only...
 目前只支持中文说明。。。
-[http://gad.qq.com/article/detail/7173953 ](http://gad.qq.com/article/detail/7173953 )
+[http://gad.qq.com/article/detail/7173953](http://gad.qq.com/article/detail/7173953)
+
+本工具目前只支持是用来**内存分布整理**，并不能用来内存详细分析，如果有内存分析需求，必须使用自带的Unity Profiler的Memory部分，或移步**MemoryProfiler**:
+[https://bitbucket.org/Unity-Technologies/memoryprofiler](https://bitbucket.org/Unity-Technologies/memoryprofiler)
 
 
 ***
@@ -20,3 +21,7 @@ Simplified-Chinese Only...
 [http://naotu.baidu.com ](http://naotu.baidu.com )
 
 注意：导出到百度脑图的txt文件最好不要勾选saveDetails，因为没有意义。同样地也可以限制minSize的大小，来达到忽略冗杂的低容量内存的目的，让脑图看起来更轻便。
+
+Contact Me:
+QQ:529419853
+Email:[mailto://529419853@qq.com](Or send a email to me)
