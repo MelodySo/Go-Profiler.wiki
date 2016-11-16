@@ -21,7 +21,3 @@ Simplified-Chinese Only...
 [http://naotu.baidu.com ](http://naotu.baidu.com )
 
 注意：导出到百度脑图的txt文件最好不要勾选saveDetails，因为没有意义。同样地也可以限制minSize的大小，来达到忽略冗杂的低容量内存的目的，让脑图看起来更轻便。
-
-Contact Me:
-QQ:529419853
-Email:[mailto://529419853@qq.com](Or send a email to me)
